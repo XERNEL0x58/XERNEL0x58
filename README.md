@@ -1,15 +1,12 @@
 # Who is XERNEL0x58 :
-💻 Android Developer </>  
-👹 Interested in Android Red Teaming  
+ANDROID NATIVE DEVELOPER 🤖 ;
 
-## Socials:
+## Socials :
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/XERNEL0x58)
-&nbsp;&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat&logo=github&logoColor=white)](https://github.com/XERNEL0x58)
-&nbsp;&nbsp;
-[![Bluesky](https://img.shields.io/badge/bsky-121011?style=flat&logo=bluesky&logoColor=white)](https://bsky.app/profile/xernel0x58.bsky.social)
 
-# Tech Stack:
+---
+
+# Tech Stack :
 ![Android](https://img.shields.io/badge/android-%233DDC84.svg?style=flat&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat&logo=kotlin&logoColor=white)
 &nbsp;&nbsp;
@@ -21,5 +18,3 @@
 &nbsp;&nbsp;
 ![Linux](https://img.shields.io/badge/linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-
----
